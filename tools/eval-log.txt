@@ -1,0 +1,11 @@
+iter0 baseline: catch/cast=0.95 fight=9.7s coins/day=643 species=12 | mash catch/cast=0 snapped=84
+iter1 reelRate .21: catch/cast=0.956 fight=7.4s coins/day=1209 species=11 | mash catch/cast=0 snapped=84
+iter2 tension split: catch/cast=0.957 fight=6.9s coins/day=1459 species=11 | mash catch/cast=0.174 snapped=68
+iter3 value x0.5: catch/cast=0.957 fight=6.9s coins/day=730 species=11 | mash catch/cast=0.174 snapped=68
+iter4 species weights: catch/cast=0.956 fight=7.1s coins/day=614 species=12 | mash catch/cast=0.179 snapped=66
+iter5 faster bites: catch/cast=0.961 fight=7.1s coins/day=802 species=11 | mash catch/cast=0.165 snapped=78
+iter6 depth gentler: catch/cast=0.961 fight=6.9s coins/day=669 species=11 | mash catch/cast=0.167 snapped=77
+iter7 pullBack: catch/cast=0.961 fight=6.9s coins/day=951 species=12 | mash catch/cast=0.167 snapped=77
+iter8 bite window: catch/cast=0.961 fight=6.9s coins/day=951 species=12 | mash catch/cast=0.167 snapped=77
+iter9 gear prices: catch/cast=0.961 fight=6.9s coins/day=951 species=12 | mash catch/cast=0.167 snapped=77
+iter10 dusk weight: catch/cast=0.961 fight=6.9s coins/day=951 species=12 | mash catch/cast=0.167 snapped=77
